@@ -1,3 +1,11 @@
+2025-08-21  Antonio Ceballos  <aceballos@gmail.com>
+
+	* Release 6.3.0
+
+2025-07-13  Antonio Ceballos  <aceballos@gmail.com>
+
+	* Pre-release 6.3.0-pre4
+
 2025-07-11  Rudolf Polzer  <divverent@gmail.com>  (tiny change)
 
 	* Fix array out of bound on empty move

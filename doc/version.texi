@@ -1,4 +1,4 @@
 @set UPDATED 23 May 2025
 @set UPDATED-MONTH May 2025
-@set EDITION 6.3.0-pre4
-@set VERSION 6.3.0-pre4
+@set EDITION 6.3.0
+@set VERSION 6.3.0

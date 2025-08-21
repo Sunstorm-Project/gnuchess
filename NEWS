@@ -6,7 +6,7 @@ NEWS of GNU Chess
   are permitted in any medium without royalty provided the copyright
   notice and this notice are preserved.
 
-Version 6.3.0 (July 2025)
+Version 6.3.0 (August 2025)
 
  - Look for gnuchess.ini in XDG_CONFIG_HOME or ~/.config/.
  - Dynamically configure gnuchess.ini from gnuchess.ini.in.
