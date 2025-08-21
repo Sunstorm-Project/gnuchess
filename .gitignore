@@ -38,6 +38,16 @@ Makefile.in
 /doc/gnuchess.ini
 /man/gnuchess.1
 
+# Manual
+/doc/gnuchess.aux
+/doc/gnuchess.cp
+/doc/gnuchess.cps
+/doc/gnuchess.log
+/doc/gnuchess.toc
+/doc/gendocs.sh
+/doc/gendocs_template
+/doc/manual/
+
 # src
 /src/gnuchess
 /src/config.h
@@ -47,6 +57,7 @@ Makefile.in
 # po
 *.gmo
 /po/remove-potcdate.sed
+/po/update_linguas.sh
 
 # test
 test/catch2/test_cmd
