@@ -1,14 +1,14 @@
 # Swedish translation of gnuchess.
-# Copyright © 2017, 2020, 2021 Free Software Foundation, Inc.
+# Copyright © 2017, 2020, 2021, 2025 Free Software Foundation, Inc.
 # This file is distributed under the same license as the gnuchess package.
-# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2017, 2020, 2021.
+# Anders Jonsson <anders.jonsson@norsjovallen.se>, 2017, 2020, 2021, 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gnuchess 6.2.9-pre3\n"
+"Project-Id-Version: gnuchess 6.3.0-pre2\n"
 "Report-Msgid-Bugs-To: bug-gnu-chess@gnu.org\n"
-"POT-Creation-Date: 2021-07-13 23:58+0200\n"
-"PO-Revision-Date: 2021-07-06 10:53+0200\n"
+"POT-Creation-Date: 2025-08-21 18:24+0200\n"
+"PO-Revision-Date: 2025-05-19 22:45+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -16,38 +16,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 3.6\n"
 
-#: src/main.cc:325
+#: src/main.cc:327
 #, c-format
 msgid "Memory out of range or invalid.\n"
 msgstr "Minne utanför intervall eller ogiltigt.\n"
 
-#: src/main.cc:342
+#: src/main.cc:344
 #, c-format
 msgid "File name is too long (max = %d).\n"
 msgstr "Filnamn är för långt (max = %d).\n"
 
-#: src/main.cc:348
+#: src/main.cc:350
 msgid "Option processing failed.\n"
 msgstr "Flaggbehandling misslyckades.\n"
 
-#: src/main.cc:389
-#, c-format
-msgid ""
-"Copyright (C) %s Free Software Foundation, Inc.\n"
-"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl."
-"html>\n"
-"This is free software: you are free to change and redistribute it.\n"
-"There is NO WARRANTY, to the extent permitted by law.\n"
-msgstr ""
-"Copyright © %s Free Software Foundation, Inc.\n"
-"Licens GPLv3+: GNU GPL version 3 eller senare <http://gnu.org/licenses/gpl."
-"html>\n"
-"Detta är fri programvara: du får fritt ändra och vidaredistribuera den.\n"
-"Det finns INGEN GARANTI, så långt lagen tillåter.\n"
-
-#: src/main.cc:508
+#: src/main.cc:506
 #, c-format
 msgid "Thinking...\n"
 msgstr "Tänker…\n"
@@ -151,7 +136,7 @@ msgstr "score   - lista efter bästa GNU-resultat först\n"
 msgid "reverse - list by GNU worst result first\n"
 msgstr "reverse - lista efter sämsta GNU-resultat först\n"
 
-#: src/frontend/cmd.cc:394 src/frontend/cmd.cc:1384
+#: src/frontend/cmd.cc:394 src/frontend/cmd.cc:1391
 #, c-format
 msgid "Board is wrong!\n"
 msgstr "Brädet är felaktigt!\n"
@@ -252,6 +237,7 @@ msgstr ""
 "\n"
 
 #: src/frontend/cmd.cc:815
+#, c-format
 msgid ""
 "Play the game of chess.\n"
 "\n"
@@ -260,230 +246,284 @@ msgstr ""
 "\n"
 
 #: src/frontend/cmd.cc:817
+#, c-format
 msgid "Options:\n"
 msgstr "Flaggor:\n"
 
 #: src/frontend/cmd.cc:818
-msgid " -h, --help         display this help and exit\n"
-msgstr " -h, --help         visa denna hjälp och avsluta\n"
+#, c-format
+msgid " -h, --help                        display this help and exit\n"
+msgstr " -h, --help                        visa denna hjälp och avsluta\n"
 
 #: src/frontend/cmd.cc:820
-msgid " -v, --version      display version information and exit\n"
-msgstr " -v, --version      visa versionsinformation och avsluta\n"
+#, c-format
+msgid ""
+" -v, --version                     display version information and exit\n"
+msgstr ""
+" -v, --version                     visa versionsinformation och avsluta\n"
 
 #: src/frontend/cmd.cc:822
-msgid " -q, --quiet        make the program silent on startup\n"
-msgstr " -q, --quiet        gör programmet tyst vid uppstart\n"
+#, c-format
+msgid " -q, --quiet                       make the program silent on startup\n"
+msgstr " -q, --quiet                       gör programmet tyst vid uppstart\n"
 
 #: src/frontend/cmd.cc:824
-msgid "     --silent       same as -q\n"
-msgstr "     --silent       samma som -q\n"
+#, c-format
+msgid "     --silent                      same as -q\n"
+msgstr "     --silent                      samma som -q\n"
 
-#: src/frontend/cmd.cc:826 src/frontend/cmd.cc:844
+#: src/frontend/cmd.cc:826 src/frontend/cmd.cc:845
+#, c-format
 msgid "\n"
 msgstr "\n"
 
 #: src/frontend/cmd.cc:828
-msgid " -x, --xboard       start in engine mode\n"
-msgstr " -x, --xboard       starta i motorläge\n"
+#, c-format
+msgid " -x, --xboard                      start in engine mode\n"
+msgstr " -x, --xboard                      starta i motorläge\n"
 
 #: src/frontend/cmd.cc:830
-msgid " -p, --post         start up showing thinking\n"
-msgstr " -p, --post         starta upp och visa tänkande\n"
+#, c-format
+msgid " -p, --post                        start up showing thinking\n"
+msgstr " -p, --post                        starta upp och visa tänkande\n"
 
 #: src/frontend/cmd.cc:832
-msgid " -e, --easy         disable thinking in opponents time\n"
-msgstr " -e, --easy         inaktivera tänkande under motståndarens tid\n"
+#, c-format
+msgid " -e, --easy                        disable thinking in opponents time\n"
+msgstr ""
+" -e, --easy                        inaktivera tänkande under motståndarens "
+"tid\n"
 
 #: src/frontend/cmd.cc:834
-msgid " -m, --manual       enable manual mode\n"
-msgstr " -m, --manual       aktivera manuellt läge\n"
+#, c-format
+msgid " -m, --manual                      enable manual mode\n"
+msgstr " -m, --manual                      aktivera manuellt läge\n"
 
 #: src/frontend/cmd.cc:836
+#, c-format
 msgid ""
-" -u, --uci          enable UCI protocol (externally behave as UCI engine)\n"
+" -u, --uci                         enable UCI protocol (that is: behave like "
+"an\n"
+"                                   UCI engine); incompatible with other "
+"options\n"
 msgstr ""
-" -u, --uci          aktivera UCI-protokoll (uppför sig externt som UCI-"
-"motor)\n"
+" -u, --uci                         aktivera UCI-protokoll (d.v.s.: agera som "
+"en\n"
+"                                   UCI-motor); inkompatibel med andra "
+"flaggor\n"
 
-#: src/frontend/cmd.cc:838
-msgid " -M size, --memory=size   specify memory usage in MB for hashtable\n"
-msgstr ""
-" -M storlek, --memory=storlek   ange minnesanvändning i MB för hashtabell\n"
-
-#: src/frontend/cmd.cc:840
+#: src/frontend/cmd.cc:839
+#, c-format
 msgid ""
-" -a filename, --addbook=filename   compile book.bin from pgn book "
-"'filename'\n"
+" -M SIZE, --memory=SIZE            specify memory usage in MB for hashtable\n"
 msgstr ""
-" -a filnamn, --addbook=filnamn   kompilera book.bin från pgn-bok ”filnamn”\n"
+" -M STORLEK, --memory=STORLEK      ange minnesanvändning i MB för "
+"hashtabell\n"
 
-#: src/frontend/cmd.cc:842
-msgid " -g, --graphic      enable graphic mode\n"
-msgstr " -g, --graphic      aktivera grafiskt läge\n"
-
-#: src/frontend/cmd.cc:846
+#: src/frontend/cmd.cc:841
+#, c-format
 msgid ""
-" Options xboard and post are accepted without leading dashes\n"
-" for backward compatibility.\n"
-"\n"
+" -a FILENAME, --addbook=FILENAME   compile book.bin from pgn book FILENAME\n"
 msgstr ""
-" Flaggorna xboard och post accepteras utan inledande\n"
-" bindestreck för bakåtkompatibilitet.\n"
-"\n"
+" -a FILNAMN, --addbook=FILNAMN     kompilera book.bin från pgn-bok FILNAMN\n"
 
-#: src/frontend/cmd.cc:850
+#: src/frontend/cmd.cc:843
+#, c-format
+msgid " -g, --graphic                     enable graphic mode\n"
+msgstr " -g, --graphic                     aktivera grafiskt läge\n"
+
+#: src/frontend/cmd.cc:847
+#, c-format
 msgid ""
-" Moves are accepted either in standard algebraic notation (SAN) or\n"
-" in coordinate algebraic notation.\n"
+"Options xboard and post are accepted without leading dashes\n"
+"for backward compatibility.\n"
 "\n"
 msgstr ""
-" Drag accepteras antingen i algebraisk standardnotation (SAN)\n"
-" eller i koordinatalgebraisk notation.\n"
+"Flaggorna xboard och post accepteras utan inledande\n"
+"bindestreck för bakåtkompatibilitet.\n"
 "\n"
 
-#: src/frontend/cmd.cc:854
+#: src/frontend/cmd.cc:851
+#, c-format
 msgid ""
-" The file 'gnuchess.ini' allows setting config options if --uci is not\n"
-" used. See 'info gnuchess' for details. The file is looked for in three\n"
-" locations according to this precedence: current directory, the\n"
-" directory pointed to by environment variable GNUCHESS_PKGDATADIR,\n"
-" or the package data directory stated at configure time.\n"
+"Moves are accepted either in standard algebraic notation (SAN) or\n"
+"in coordinate algebraic notation.\n"
 "\n"
 msgstr ""
-" Filen ”gnuchess.ini” tillåter inställning av konfigurationsflaggor om\n"
-" --uci inte används. Se ”info gnuchess” för detaljer. Filen kommer sökas\n"
-" på tre platser i denna ordning: aktuell katalog, katalogen som\n"
-" miljövariabeln GNUCHESS_PKGDATADIR pekar på, eller paketdatakatalogen\n"
-" som anges vid konfigurationstid.\n"
+"Drag accepteras antingen i algebraisk standardnotation (SAN)\n"
+"eller i koordinatalgebraisk notation.\n"
 "\n"
 
-#: src/frontend/cmd.cc:861
+#: src/frontend/cmd.cc:855
+#, c-format
 msgid ""
-"Report bugs to <bug-gnu-chess@gnu.org>.\n"
+"The file 'gnuchess.ini' allows setting configuration options, but it is\n"
+"ignored if the --uci option is used. See 'info gnuchess' for details\n"
+"about the options. The program will look for 'gnuchess.ini' in\n"
+"$XDG_CONFIG_HOME/gnuchess/ and $HOME/.config/gnuchess/ in that order,\n"
+"and it will use the first one it finds, if any.\n"
 "\n"
 msgstr ""
-"Rapportera fel till <bug-gnu-chess@gnu.org>\n"
-"Skicka synpunkter på översättningen till <tp-sv@listor.tp-sv.se>\n"
+"Filen ”gnuchess.ini” tillåter inställning av konfigurationsflaggor, men\n"
+"ignoreras om flaggan --uci används. Se ”info gnuchess” för detaljer\n"
+"om flaggorna. Programmet kommer söka ”gnuchess.ini” i\n"
+"$XDG_CONFIG_HOME/gnuchess/ och $HOME/.config/gnuchess/ i den ordningen,\n"
+"och kommer använda den första den hittar, om någon.\n"
 "\n"
 
-#: src/frontend/cmd.cc:909 src/frontend/cmd.cc:1363
+#: src/frontend/cmd.cc:862
+#, c-format
+msgid "Report bugs to: <bug-gnu-chess@gnu.org>.\n"
+msgstr ""
+"Rapportera fel till: <bug-gnu-chess@gnu.org>\n"
+"Skicka synpunkter på översättningen till: <tp-sv@listor.tp-sv.se>\n"
+
+#: src/frontend/cmd.cc:864
+#, c-format
+msgid "%s home page: <https://www.gnu.org/software/chess/>\n"
+msgstr "Webbsida för %s: <https://www.gnu.org/software/chess/>\n"
+
+#: src/frontend/cmd.cc:866
+#, c-format
+msgid ""
+"General help using GNU software: <https://www.gnu.org/gethelp/>\n"
+"\n"
+msgstr ""
+"Allmän hjälp för GNU-programvara: <https://www.gnu.org/gethelp/>\n"
+"\n"
+
+#: src/frontend/cmd.cc:913 src/frontend/cmd.cc:1370
 #, c-format
 msgid "Invalid move: %s\n"
 msgstr "Ogiltigt drag: %s\n"
 
-#: src/frontend/cmd.cc:923
+#: src/frontend/cmd.cc:921
+#, c-format
+msgid ""
+"Copyright (C) %s Free Software Foundation, Inc.\n"
+"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl."
+"html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"Copyright © %s Free Software Foundation, Inc.\n"
+"Licens GPLv3+: GNU GPL version 3 eller senare <https://gnu.org/licenses/gpl."
+"html>\n"
+"Detta är fri programvara: du får fritt ändra och vidaredistribuera den.\n"
+"Det finns INGEN GARANTI, så långt lagen tillåter.\n"
+
+#: src/frontend/cmd.cc:930
 #, c-format
 msgid "Coordinate display enabled.\n"
 msgstr "Koordinatvisning aktiverad.\n"
 
-#: src/frontend/cmd.cc:928
+#: src/frontend/cmd.cc:935
 #, c-format
 msgid "Coordinate display disabled.\n"
 msgstr "Koordinatvisning inaktiverad.\n"
 
-#: src/frontend/cmd.cc:937
+#: src/frontend/cmd.cc:944
 #, c-format
 msgid "Command 'white' is currently not supported.\n"
 msgstr "Kommandot ”white” stöds för närvarande inte.\n"
 
-#: src/frontend/cmd.cc:969
+#: src/frontend/cmd.cc:976
 #, c-format
 msgid "My rating = %d\n"
 msgstr "Min ranking = %d\n"
 
-#: src/frontend/cmd.cc:970
+#: src/frontend/cmd.cc:977
 #, c-format
 msgid "Opponent rating = %d\n"
 msgstr "Motståndarranking = %d\n"
 
-#: src/frontend/cmd.cc:972
+#: src/frontend/cmd.cc:979
 msgid "time"
 msgstr "tid"
 
-#: src/frontend/cmd.cc:974
+#: src/frontend/cmd.cc:981
 msgid "moves"
 msgstr "drag"
 
-#: src/frontend/cmd.cc:979 src/frontend/cmd.cc:986 src/frontend/cmd.cc:995
-#: src/frontend/cmd.cc:1004
+#: src/frontend/cmd.cc:986 src/frontend/cmd.cc:993 src/frontend/cmd.cc:1002
+#: src/frontend/cmd.cc:1011
 #, c-format
 msgid "No. of moves generated = %ld\n"
 msgstr "Antal genererade drag = %ld\n"
 
-#: src/frontend/cmd.cc:1008
+#: src/frontend/cmd.cc:1015
 #, c-format
 msgid "Command 'show eval/score' is currently not supported.\n"
 msgstr "Kommandot ”show eval/score” stöds för närvarande inte.\n"
 
-#: src/frontend/cmd.cc:1015
+#: src/frontend/cmd.cc:1022
 #, c-format
 msgid "Command 'show pin' is currently not supported.\n"
 msgstr "Kommandot ”show pin” stöds för närvarande inte.\n"
 
-#: src/frontend/cmd.cc:1027
+#: src/frontend/cmd.cc:1034
 #, c-format
 msgid "Command 'test' is currently not supported.\n"
 msgstr "Kommandot ”test” stöds för närvarande inte.\n"
 
-#: src/frontend/cmd.cc:1045
+#: src/frontend/cmd.cc:1052
 msgid " Quits the program."
 msgstr " Avslutar programmet."
 
-#: src/frontend/cmd.cc:1047
+#: src/frontend/cmd.cc:1054
 msgid " In analysis mode this stops analysis, otherwise it quits the program."
 msgstr ""
 " I analysläge stoppar detta analys, i annat fall avslutar det programmet."
 
-#: src/frontend/cmd.cc:1049
+#: src/frontend/cmd.cc:1056
 msgid " Produces a help blurb corresponding to this list of commands."
 msgstr " Producerar en hjälptext som motsvarar denna lista över kommandon."
 
-#: src/frontend/cmd.cc:1051
-msgid " add - compiles book.bin from a pgn book file"
-msgstr " add - kompilerar book.bin från en pgn-bokfil"
+#: src/frontend/cmd.cc:1058
+msgid " add FILENAME - compiles book.bin from pgn book FILENAME"
+msgstr " add FILNAMN - kompilerar book.bin från en pgn-boken FILNAMN"
 
-#: src/frontend/cmd.cc:1052
+#: src/frontend/cmd.cc:1059
 msgid " on - enables use of book (default)"
 msgstr " on - aktiverar användning av bok (standard)"
 
-#: src/frontend/cmd.cc:1053
+#: src/frontend/cmd.cc:1060
 msgid " off - disables use of book"
 msgstr " off - inaktiverar användning av bok"
 
-#: src/frontend/cmd.cc:1054
+#: src/frontend/cmd.cc:1061
 msgid " worst - plays worst move from book"
 msgstr " worst - spelar värsta drag från bok"
 
-#: src/frontend/cmd.cc:1055
+#: src/frontend/cmd.cc:1062
 msgid " best - plays best move from book"
 msgstr " best - spelar bästa drag från bok"
 
-#: src/frontend/cmd.cc:1056
+#: src/frontend/cmd.cc:1063
 msgid " prefer - same as 'book on' (default)"
 msgstr " prefer - samma som ”book on” (standard)"
 
-#: src/frontend/cmd.cc:1057
+#: src/frontend/cmd.cc:1064
 msgid " random - plays any move from book"
 msgstr " random - spelar något drag från bok"
 
-#: src/frontend/cmd.cc:1059
+#: src/frontend/cmd.cc:1066
 msgid " Prints out the version of this program."
 msgstr " Skriver ut programmets version."
 
-#: src/frontend/cmd.cc:1062
+#: src/frontend/cmd.cc:1069
 msgid " Backs up one move in pgn loaded game."
 msgstr " Går bakåt ett drag i pgn-inläst spel."
 
-#: src/frontend/cmd.cc:1064
+#: src/frontend/cmd.cc:1071
 msgid " Saves the game so far from memory to the file."
 msgstr " Sparar spelet så här långt från minne till filen."
 
-#: src/frontend/cmd.cc:1066
+#: src/frontend/cmd.cc:1073
 msgid " Loads the game in the file into memory."
 msgstr " Läser in spelet i filen till minne."
 
-#: src/frontend/cmd.cc:1068
+#: src/frontend/cmd.cc:1075
 msgid ""
 " Loads the game in the file into memory, and enables\n"
 " the commands 'first', 'last', 'next', 'previous'."
@@ -491,19 +531,19 @@ msgstr ""
 " Läser in spelet i filen till minne, och aktiverar\n"
 " kommandona ”first”, ”last”, ”next”, ”previous”."
 
-#: src/frontend/cmd.cc:1072
+#: src/frontend/cmd.cc:1079
 msgid " Advances one move in pgn loaded game."
 msgstr " Går framåt ett drag i pgn-inläst spel."
 
-#: src/frontend/cmd.cc:1074
+#: src/frontend/cmd.cc:1081
 msgid " Goes to begin position of pgn loaded game."
 msgstr " Går till startposition i pgn-inläst spel."
 
-#: src/frontend/cmd.cc:1076
+#: src/frontend/cmd.cc:1083
 msgid " Goes to end position of pgn loaded game."
 msgstr " Går till slutposition i pgn-inläst spel."
 
-#: src/frontend/cmd.cc:1079
+#: src/frontend/cmd.cc:1086
 msgid ""
 " Makes the program stop moving. You may now enter moves\n"
 " to reach some position in the future."
@@ -511,15 +551,15 @@ msgstr ""
 " Får programmet att sluta röra sig. Du kan nu ange drag\n"
 " för att nå någon framtida position."
 
-#: src/frontend/cmd.cc:1083
+#: src/frontend/cmd.cc:1090
 msgid " Program plays white."
 msgstr " Program spelar vit."
 
-#: src/frontend/cmd.cc:1085
+#: src/frontend/cmd.cc:1092
 msgid " Program plays black."
 msgstr " Program spelar svart."
 
-#: src/frontend/cmd.cc:1087
+#: src/frontend/cmd.cc:1094
 msgid ""
 " Computer takes whichever side is on move and begins its\n"
 " thinking immediately."
@@ -527,7 +567,7 @@ msgstr ""
 " Datorn tar den sida som är vid draget och börjar tänka\n"
 " omedelbart."
 
-#: src/frontend/cmd.cc:1090
+#: src/frontend/cmd.cc:1097
 msgid ""
 " Arranges for verbose thinking output showing variation, score,\n"
 " time, depth, etc."
@@ -535,11 +575,11 @@ msgstr ""
 " Arrangerar för utförligt utdata för tänkande som visar variation,\n"
 " poäng, tid, djup, o.s.v."
 
-#: src/frontend/cmd.cc:1093
+#: src/frontend/cmd.cc:1100
 msgid " Turns off verbose thinking output."
 msgstr " Slår av utförligt utdata för tänkande."
 
-#: src/frontend/cmd.cc:1095
+#: src/frontend/cmd.cc:1102
 msgid ""
 " Lets you input your name. Also writes the log.nnn and\n"
 " corresponding game.nnn files. For details please see\n"
@@ -550,11 +590,11 @@ msgstr ""
 " för extra filformat."
 
 # Ett telnetprotokoll för internetschackservrar http://www.nicklong.net/chess/ics.htm
-#: src/frontend/cmd.cc:1099
+#: src/frontend/cmd.cc:1106
 msgid " Mostly used by Internet Chess Server."
 msgstr " Används främst av Internet Chess Server."
 
-#: src/frontend/cmd.cc:1101
+#: src/frontend/cmd.cc:1108
 msgid ""
 " This command reactivates a game that has been terminated automatically\n"
 " due to checkmate or no more time on the clock. However, it does not\n"
@@ -566,15 +606,15 @@ msgstr ""
 " dessa villkor. Så du skulle behöva ångra ett drag eller två, eller\n"
 " lägga till tid på klockan med ”level” eller ”time”."
 
-#: src/frontend/cmd.cc:1106
+#: src/frontend/cmd.cc:1113
 msgid " Inputs the estimated rating for computer and for its opponent."
 msgstr " Matar in den beräknade rankingen för datorn och för dess motståndare."
 
-#: src/frontend/cmd.cc:1108
+#: src/frontend/cmd.cc:1115
 msgid " Sets up a new game (i.e. pieces in original positions)."
 msgstr " Ställer upp ett nytt spel (d.v.s. pjäser i ursprungspositioner)."
 
-#: src/frontend/cmd.cc:1110
+#: src/frontend/cmd.cc:1117
 msgid ""
 " Inputs time left in game for computer in hundredths of a second.\n"
 " Mostly used by Internet Chess Server."
@@ -582,37 +622,37 @@ msgstr ""
 " Matar in kvarvarande tid av spel för datorn i hundradels sekunder.\n"
 " Används främst av Internet Chess Server."
 
-#: src/frontend/cmd.cc:1113
+#: src/frontend/cmd.cc:1120
 msgid " on - enables using the memory hash table to speed up search"
 msgstr ""
 " on - aktiverar användning av minneshashtabellen för att snabba upp sökning"
 
-#: src/frontend/cmd.cc:1114
+#: src/frontend/cmd.cc:1121
 msgid " off - disables the memory hash table"
 msgstr " off - inaktiverar minneshashtabellen"
 
-#: src/frontend/cmd.cc:1116
+#: src/frontend/cmd.cc:1123
 msgid " Sets the hash table to permit storage of N MB."
 msgstr " Ställer in hashtabellen att tillåta lagring på N MB."
 
-#: src/frontend/cmd.cc:1118
+#: src/frontend/cmd.cc:1125
 msgid " on - enables using the null-move heuristic to speed up search"
 msgstr ""
 " on - aktiverar användning av nolldragssökning för att snabba upp sökning"
 
-#: src/frontend/cmd.cc:1119
+#: src/frontend/cmd.cc:1126
 msgid " off - disables using the null-move heuristic"
 msgstr " on - inaktiverar användning av nolldragssökning"
 
-#: src/frontend/cmd.cc:1121
+#: src/frontend/cmd.cc:1128
 msgid " on - enables use of xboard/winboard"
 msgstr " on - aktiverar användning av xboard/winboard"
 
-#: src/frontend/cmd.cc:1122
+#: src/frontend/cmd.cc:1129
 msgid " off - disables use of xboard/winboard"
 msgstr " off - inaktiverar användning av xboard/winboard"
 
-#: src/frontend/cmd.cc:1124
+#: src/frontend/cmd.cc:1131
 msgid ""
 " Sets the program to look N ply (half-moves) deep for every\n"
 " search it performs. If there is a checkmate or other condition\n"
@@ -622,7 +662,7 @@ msgstr ""
 " sökning det genomför. Om det finns en schackmatt eller annat\n"
 " villkor som inte tillåter det djupet, så utförs det inte."
 
-#: src/frontend/cmd.cc:1128
+#: src/frontend/cmd.cc:1135
 msgid ""
 " Sets time control to be MOVES in MINUTES, with each move giving\n"
 " an INCREMENT (in seconds, i.e. a Fischer-style clock)."
@@ -630,116 +670,116 @@ msgstr ""
 " Ställer in tidskontroll till DRAG på MINUTER, med varje drag\n"
 " givande en ÖKNING (i sekunder, d.v.s. en Fischerklocka)."
 
-#: src/frontend/cmd.cc:1132
+#: src/frontend/cmd.cc:1139
 msgid " Loads a position in EPD format from disk into memory."
 msgstr " Läser in en position i EPD-format från disk till minne."
 
-#: src/frontend/cmd.cc:1135
+#: src/frontend/cmd.cc:1142
 msgid " Saves game position into EPD format from memory to disk."
 msgstr " Sparar spelposition till EPD-format från minne till disk."
 
-#: src/frontend/cmd.cc:1137
+#: src/frontend/cmd.cc:1144
 msgid " Switches side to move."
 msgstr " Byter sida som ska dra."
 
-#: src/frontend/cmd.cc:1140
+#: src/frontend/cmd.cc:1147
 msgid " Solves the positions in FILENAME."
 msgstr " Löser positionerna i FILENAME."
 
-#: src/frontend/cmd.cc:1142
+#: src/frontend/cmd.cc:1149
 msgid " Backs up two moves in game history."
 msgstr " Går bakåt två drag i spelhistorik."
 
-#: src/frontend/cmd.cc:1144
+#: src/frontend/cmd.cc:1151
 msgid " Backs up one move in game history."
 msgstr " Går bakåt ett drag i spelhistorik."
 
-#: src/frontend/cmd.cc:1146
+#: src/frontend/cmd.cc:1153
 msgid " Displays command line syntax."
 msgstr " Visar kommandoradssyntax."
 
-#: src/frontend/cmd.cc:1148
+#: src/frontend/cmd.cc:1155
 msgid " board - displays the current board"
 msgstr " board - visar aktuellt bräde"
 
-#: src/frontend/cmd.cc:1149
+#: src/frontend/cmd.cc:1156
 msgid " time - displays the time settings"
 msgstr " time - visar tidsinställningarna"
 
-#: src/frontend/cmd.cc:1150
+#: src/frontend/cmd.cc:1157
 msgid " moves - shows all moves using one call to routine"
 msgstr " moves - visar alla drag med ett anrop till rutin"
 
-#: src/frontend/cmd.cc:1151
+#: src/frontend/cmd.cc:1158
 msgid " escape - shows moves that escape from check using one call to routine"
 msgstr " escape - visar drag som undkommer schack med ett anrop till rutin"
 
-#: src/frontend/cmd.cc:1152
+#: src/frontend/cmd.cc:1159
 msgid " noncapture - shows non-capture moves"
 msgstr " noncapture - visar drag som inte tar en pjäs"
 
-#: src/frontend/cmd.cc:1153
+#: src/frontend/cmd.cc:1160
 msgid " capture - shows capture moves"
 msgstr " capture - visar drag som tar en pjäs"
 
-#: src/frontend/cmd.cc:1154
+#: src/frontend/cmd.cc:1161
 msgid " eval [or score] - shows the evaluation per piece and overall"
 msgstr " eval [eller score] - visar evalueringen per pjäs och sammanlagt"
 
-#: src/frontend/cmd.cc:1155
+#: src/frontend/cmd.cc:1162
 msgid " game - shows moves in game history"
 msgstr " game - visar drag i spelhistorik"
 
-#: src/frontend/cmd.cc:1156
+#: src/frontend/cmd.cc:1163
 msgid " pin - shows pinned pieces"
 msgstr " pin - visar bundna pjäser"
 
-#: src/frontend/cmd.cc:1158
+#: src/frontend/cmd.cc:1165
 msgid " movelist - reads in an epd file and shows legal moves for its entries"
 msgstr ""
 " movelist - läser in en epd-fil och visar tillåtna drag för dess poster"
 
-#: src/frontend/cmd.cc:1159
+#: src/frontend/cmd.cc:1166
 msgid ""
 " capture - reads in an epd file and shows legal captures for its entries"
 msgstr ""
 " capture - läser in en epd-fil och visar tillåtet tagande för dess poster"
 
-#: src/frontend/cmd.cc:1160
+#: src/frontend/cmd.cc:1167
 msgid " movegenspeed - tests speed of move generator"
 msgstr " movegenspeed - testar hastighet på draggeneratorn"
 
-#: src/frontend/cmd.cc:1161
+#: src/frontend/cmd.cc:1168
 msgid " capturespeed - tests speed of capture move generator"
 msgstr " capturespeed - testar hastighet på generatorn för tagande drag"
 
-#: src/frontend/cmd.cc:1162
+#: src/frontend/cmd.cc:1169
 msgid " eval - reads in an epd file and shows evaluation for its entries"
 msgstr " eval - läser in en epd-fil och visar evaluering för dess poster"
 
-#: src/frontend/cmd.cc:1163
+#: src/frontend/cmd.cc:1170
 msgid " evalspeed - tests speed of the evaluator"
 msgstr " evalspeed - testar hastighet på evalueraren"
 
-#: src/frontend/cmd.cc:1165
+#: src/frontend/cmd.cc:1172
 msgid " Shows moves from opening book."
 msgstr " Visar drag från öppningsbok."
 
-#: src/frontend/cmd.cc:1167
+#: src/frontend/cmd.cc:1174
 msgid " Enables display board in graphic mode."
 msgstr " Aktiverar visning av bräde i grafiskt läge."
 
-#: src/frontend/cmd.cc:1169
+#: src/frontend/cmd.cc:1176
 msgid " Disables graphic mode and display classical view."
 msgstr " Inaktiverar grafiskt läge och visar klassiskt läge."
 
-#: src/frontend/cmd.cc:1171
+#: src/frontend/cmd.cc:1178
 msgid ""
 " Displays the chessboard rank and file in both graphic and classical views."
 msgstr ""
 " Visar raden och linjen för schackbrädet både i grafiskt och klassiskt läge."
 
-#: src/frontend/cmd.cc:1173
+#: src/frontend/cmd.cc:1180
 msgid ""
 " Does not display the chessboard rank nor file in either mode (graphic nor "
 "classical)."
@@ -747,7 +787,7 @@ msgstr ""
 " Visar inte raden eller linjen för schackbrädet i någotdera läge (grafiskt "
 "eller klassiskt)."
 
-#: src/frontend/cmd.cc:1199
+#: src/frontend/cmd.cc:1206
 #, c-format
 msgid ""
 "Help for command '%s' not found.\n"
@@ -756,12 +796,12 @@ msgstr ""
 "Ingen hjälp hittades för kommandot ”%s”.\n"
 "\n"
 
-#: src/frontend/cmd.cc:1201
+#: src/frontend/cmd.cc:1208
 #, c-format
 msgid "List of commands: (help COMMAND to get more help)\n"
 msgstr "Lista över kommandon: (help KOMMANDO för mer hjälp)\n"
 
-#: src/frontend/engine.cc:316
+#: src/frontend/engine.cc:325
 #, c-format
 msgid ""
 "\n"

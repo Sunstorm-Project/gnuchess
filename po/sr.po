@@ -1,61 +1,47 @@
 # Serbian translation of gnuchess.
 # Copyright © 2020 Free Software Foundation, Inc.
 # This file is distributed under the same license as the gnuchess package.
-# Мирослав Николић <miroslavnikolic@rocketmail.com>, 2013—2021.
+# Мирослав Николић <miroslavnikolic@rocketmail.com>, 2013-2025.
 msgid ""
 msgstr ""
-"Project-Id-Version: gnuchess-6.2.8-pre1\n"
+"Project-Id-Version: gnuchess-6.3.0-pre2\n"
 "Report-Msgid-Bugs-To: bug-gnu-chess@gnu.org\n"
-"POT-Creation-Date: 2021-07-13 23:58+0200\n"
-"PO-Revision-Date: 2021-03-28 18:36+0200\n"
+"POT-Creation-Date: 2025-08-21 18:24+0200\n"
+"PO-Revision-Date: 2025-05-20 07:03+0200\n"
 "Last-Translator: Мирослав Николић <miroslavnikolic@rocketmail.com>\n"
 "Language-Team: Serbian <(nothing)>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.5\n"
 
-#: src/main.cc:325
+#: src/main.cc:327
 #, c-format
 msgid "Memory out of range or invalid.\n"
 msgstr "Меморија је ван опсега или је неисправна.\n"
 
-#: src/main.cc:342
+#: src/main.cc:344
 #, c-format
 msgid "File name is too long (max = %d).\n"
 msgstr "Назив датотеке је предуг (најв. = %d).\n"
 
-#: src/main.cc:348
+#: src/main.cc:350
 msgid "Option processing failed.\n"
 msgstr "Обрада опције није успела.\n"
 
-#: src/main.cc:389
-#, c-format
-msgid ""
-"Copyright (C) %s Free Software Foundation, Inc.\n"
-"License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl."
-"html>\n"
-"This is free software: you are free to change and redistribute it.\n"
-"There is NO WARRANTY, to the extent permitted by law.\n"
-msgstr ""
-"Ауторска права © %s Задужбина слободног софтвера, доо.\n"
-"Дозвола ОЈЛи3+: Гнуова ОЈЛ издање 3 или новије <http://gnu.org/licenses/gpl."
-"html>\n"
-"Ово је слободан софтвер: можете га слободно мењати и расподељивати.\n"
-"БЕЗ ГАРАНЦИЈЕ, у границама дозвољених законом.\n"
-
-#: src/main.cc:508
+#: src/main.cc:506
 #, c-format
 msgid "Thinking...\n"
 msgstr "Размишљам...\n"
 
 #: src/frontend/cmd.cc:177
-#, fuzzy, c-format
+#, c-format
 msgid "Error loading PGN file '%s'.\n"
-msgstr "Грешка читања датотеке „%s“.\n"
+msgstr "Грешка учитавања ПГН датотеке „%s“.\n"
 
 #: src/frontend/cmd.cc:190
 #, c-format
@@ -81,27 +67,27 @@ msgstr ""
 #: src/frontend/cmd.cc:236
 #, c-format
 msgid "Book is now on.\n"
-msgstr "књига је сада укључена.\n"
+msgstr "Књига је сада укључена.\n"
 
 #: src/frontend/cmd.cc:239
 #, c-format
 msgid "Book is now off.\n"
-msgstr "књига је сада искључена.\n"
+msgstr "Књига је сада искључена.\n"
 
 #: src/frontend/cmd.cc:242
 #, c-format
 msgid "Book is now best.\n"
-msgstr "књига је сада најбоља.\n"
+msgstr "Књига је сада најбоља.\n"
 
 #: src/frontend/cmd.cc:245
 #, c-format
 msgid "Book is now worst.\n"
-msgstr "књига је сада најгора.\n"
+msgstr "Књига је сада најгора.\n"
 
 #: src/frontend/cmd.cc:248
 #, c-format
 msgid "Book is now random.\n"
-msgstr "књига је сада насумична.\n"
+msgstr "Књига је сада насумична.\n"
 
 #: src/frontend/cmd.cc:250
 #, c-format
@@ -151,15 +137,15 @@ msgstr "score   — исписује према Гнуу прво најбољи
 msgid "reverse - list by GNU worst result first\n"
 msgstr "score   — исписује према Гнуу прво најгори резултат\n"
 
-#: src/frontend/cmd.cc:394 src/frontend/cmd.cc:1384
+#: src/frontend/cmd.cc:394 src/frontend/cmd.cc:1391
 #, c-format
 msgid "Board is wrong!\n"
 msgstr "Табла је погрешна!\n"
 
 #: src/frontend/cmd.cc:401
-#, fuzzy, c-format
+#, c-format
 msgid "Error loading EPD file '%s'.\n"
-msgstr "Грешка читања датотеке „%s“.\n"
+msgstr "Грешка учитавања ЕПД датотеке „%s“.\n"
 
 #: src/frontend/cmd.cc:458
 #, c-format
@@ -254,6 +240,7 @@ msgstr ""
 "\n"
 
 #: src/frontend/cmd.cc:815
+#, c-format
 msgid ""
 "Play the game of chess.\n"
 "\n"
@@ -262,233 +249,284 @@ msgstr ""
 "\n"
 
 #: src/frontend/cmd.cc:817
+#, c-format
 msgid "Options:\n"
 msgstr "Опције:\n"
 
 #: src/frontend/cmd.cc:818
-msgid " -h, --help         display this help and exit\n"
-msgstr " -h, --help         приказује ову помоћ и излази\n"
+#, c-format
+msgid " -h, --help                        display this help and exit\n"
+msgstr " -h, --help                        приказује ову помоћ и излази\n"
 
 #: src/frontend/cmd.cc:820
-msgid " -v, --version      display version information and exit\n"
-msgstr " -v, --version      исписује податке о издању и излази\n"
+#, c-format
+msgid ""
+" -v, --version                     display version information and exit\n"
+msgstr ""
+" -v, --version                     исписује податке о издању и излази\n"
 
 #: src/frontend/cmd.cc:822
-msgid " -q, --quiet        make the program silent on startup\n"
-msgstr " -q, --quiet        чини програм тихим приликом покретања\n"
+#, c-format
+msgid " -q, --quiet                       make the program silent on startup\n"
+msgstr ""
+" -q, --quiet                       чини програм тихим приликом покретања\n"
 
 #: src/frontend/cmd.cc:824
-msgid "     --silent       same as -q\n"
-msgstr "     --silent       исто као „-q“\n"
+#, c-format
+msgid "     --silent                      same as -q\n"
+msgstr "     --silent                      исто као „-q“\n"
 
-#: src/frontend/cmd.cc:826 src/frontend/cmd.cc:844
+#: src/frontend/cmd.cc:826 src/frontend/cmd.cc:845
+#, c-format
 msgid "\n"
 msgstr "\n"
 
 #: src/frontend/cmd.cc:828
-msgid " -x, --xboard       start in engine mode\n"
-msgstr " -x, --xboard       покреће се у ређиму машине\n"
+#, c-format
+msgid " -x, --xboard                      start in engine mode\n"
+msgstr " -x, --xboard                      покреће се у режиму машине\n"
 
 #: src/frontend/cmd.cc:830
-msgid " -p, --post         start up showing thinking\n"
-msgstr " -p, --post         почиње показујући размишљања\n"
+#, c-format
+msgid " -p, --post                        start up showing thinking\n"
+msgstr " -p, --post                        почиње показујући размишљања\n"
 
 #: src/frontend/cmd.cc:832
-msgid " -e, --easy         disable thinking in opponents time\n"
-msgstr " -e, --easy         искључује размишљање у току противничког времена\n"
+#, c-format
+msgid " -e, --easy                        disable thinking in opponents time\n"
+msgstr ""
+" -e, --easy                        искључује размишљање у току противничког "
+"времена\n"
 
 #: src/frontend/cmd.cc:834
-msgid " -m, --manual       enable manual mode\n"
-msgstr " -m, --manual       укључује ручни режим\n"
+#, c-format
+msgid " -m, --manual                      enable manual mode\n"
+msgstr " -m, --manual                      укључује ручни режим\n"
 
 #: src/frontend/cmd.cc:836
+#, c-format
 msgid ""
-" -u, --uci          enable UCI protocol (externally behave as UCI engine)\n"
+" -u, --uci                         enable UCI protocol (that is: behave like "
+"an\n"
+"                                   UCI engine); incompatible with other "
+"options\n"
 msgstr ""
-" -u, --uci          укључује УЦИ протокол (споља се понаша као УЦИ машина)\n"
+" -u, --uci                         укључује UCI протокол (тако је: понаша се "
+"као\n"
+"                                   UCI погон); није сагласна са другим "
+"опцијама\n"
 
-#: src/frontend/cmd.cc:838
-msgid " -M size, --memory=size   specify memory usage in MB for hashtable\n"
-msgstr ""
-" -M величина, --memory=величина                наводи коришћење меморије у "
-"MB за хеш табелу\n"
-
-#: src/frontend/cmd.cc:840
+#: src/frontend/cmd.cc:839
+#, c-format
 msgid ""
-" -a filename, --addbook=filename   compile book.bin from pgn book "
-"'filename'\n"
+" -M SIZE, --memory=SIZE            specify memory usage in MB for hashtable\n"
 msgstr ""
-" -a назив датотеке, --addbook=назив датотеке   преводи „book.bin“ из „назива "
-"датотеке“  пгн књиге\n"
+" -M ВЛЧНА, --memory=ВЛЧНА          наводи коришћење меморије у MB за хеш "
+"табелу\n"
 
-#: src/frontend/cmd.cc:842
-msgid " -g, --graphic      enable graphic mode\n"
-msgstr ""
-" -g, --graphic                                 укључује графички режим\n"
-
-#: src/frontend/cmd.cc:846
+#: src/frontend/cmd.cc:841
+#, c-format
 msgid ""
-" Options xboard and post are accepted without leading dashes\n"
-" for backward compatibility.\n"
+" -a FILENAME, --addbook=FILENAME   compile book.bin from pgn book FILENAME\n"
+msgstr ""
+" -a ДТТКA, --addbook=ДТТКA         преводи „book.bin“ из НАЗИВДАТОТЕКЕ пгн "
+"књиге\n"
+
+#: src/frontend/cmd.cc:843
+#, c-format
+msgid " -g, --graphic                     enable graphic mode\n"
+msgstr " -g, --graphic                     укључује графички режим\n"
+
+#: src/frontend/cmd.cc:847
+#, c-format
+msgid ""
+"Options xboard and post are accepted without leading dashes\n"
+"for backward compatibility.\n"
 "\n"
 msgstr ""
-" Опције „xboard“ и „post“ су прихваћене без водећих цртица\n"
+"Опције „xboard“ и „post“ су прихваћене без водећих цртица\n"
 " зарад сагласности са старијим издањима.\n"
 "\n"
 
-#: src/frontend/cmd.cc:850
+#: src/frontend/cmd.cc:851
+#, c-format
 msgid ""
-" Moves are accepted either in standard algebraic notation (SAN) or\n"
-" in coordinate algebraic notation.\n"
+"Moves are accepted either in standard algebraic notation (SAN) or\n"
+"in coordinate algebraic notation.\n"
 "\n"
 msgstr ""
-" Потези се прихватају и у стандардном алгебарском представљању (САП)\n"
+"Потези се прихватају и у стандардном алгебарском представљању (САП)\n"
 " или у координатном алгебарском представљању.\n"
 "\n"
 
-#: src/frontend/cmd.cc:854
-#, fuzzy
+#: src/frontend/cmd.cc:855
+#, c-format
 msgid ""
-" The file 'gnuchess.ini' allows setting config options if --uci is not\n"
-" used. See 'info gnuchess' for details. The file is looked for in three\n"
-" locations according to this precedence: current directory, the\n"
-" directory pointed to by environment variable GNUCHESS_PKGDATADIR,\n"
-" or the package data directory stated at configure time.\n"
+"The file 'gnuchess.ini' allows setting configuration options, but it is\n"
+"ignored if the --uci option is used. See 'info gnuchess' for details\n"
+"about the options. The program will look for 'gnuchess.ini' in\n"
+"$XDG_CONFIG_HOME/gnuchess/ and $HOME/.config/gnuchess/ in that order,\n"
+"and it will use the first one it finds, if any.\n"
 "\n"
 msgstr ""
-" Датотека „gnuchess.ini“ омогућава постављање опција подешавања ако се "
-"опција\n"
-" „--uci“ не користи. Видите „info gnuchess“ за појединости. Датотека jе\n"
-" закључана на три локације по следећем реду: у текућем директоријуму, у\n"
-" директоријуму на који указује променљива окружења „GNUCHESS_PKGDATADIR“\n"
-" или у директоријуму података пакета створеног у време подешавања.\n"
+"Датотека „gnuchess.ini“ омогућава постављање опција подешавања,\n"
+"али се занемарује ако се користи опција „--uci“. Видите „info gnuchess“\n"
+"за појединости о опцијама. Програм ће тражити „gnuchess.ini“ у\n"
+"„$XDG_CONFIG_HOME/gnuchess/“ и „$HOME/.config/gnuchess/“ овим редом,\n"
+"и користиће прву коју нађе, ако је има.\n"
 "\n"
 
-#: src/frontend/cmd.cc:861
+#: src/frontend/cmd.cc:862
+#, c-format
+msgid "Report bugs to: <bug-gnu-chess@gnu.org>.\n"
+msgstr "Пријавите грешке на <bug-gnu-chess@gnu.org>.\n"
+
+#: src/frontend/cmd.cc:864
+#, c-format
+msgid "%s home page: <https://www.gnu.org/software/chess/>\n"
+msgstr "Матична страница „%s“: <https://www.gnu.org/software/chess/>\n"
+
+#: src/frontend/cmd.cc:866
+#, c-format
 msgid ""
-"Report bugs to <bug-gnu-chess@gnu.org>.\n"
+"General help using GNU software: <https://www.gnu.org/gethelp/>\n"
 "\n"
 msgstr ""
-"Пријавите грешке на <bug-gnu-chess@gnu.org>.\n"
+"Општа помоћ при коришћењу Гну софтвера: <https://www.gnu.org/gethelp/>\n"
 "\n"
 
-#: src/frontend/cmd.cc:909 src/frontend/cmd.cc:1363
+#: src/frontend/cmd.cc:913 src/frontend/cmd.cc:1370
 #, c-format
 msgid "Invalid move: %s\n"
 msgstr "Неисправан потез: %s\n"
 
-#: src/frontend/cmd.cc:923
+#: src/frontend/cmd.cc:921
+#, c-format
+msgid ""
+"Copyright (C) %s Free Software Foundation, Inc.\n"
+"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl."
+"html>\n"
+"This is free software: you are free to change and redistribute it.\n"
+"There is NO WARRANTY, to the extent permitted by law.\n"
+msgstr ""
+"Ауторска права © %s Фондација слободног софтвера, Инц.\n"
+"Дозвола ОЈЛи3+: Гнуова ОЈЛ издање 3 или новије <http://gnu.org/licenses/gpl."
+"html>\n"
+"Ово је слободан софтвер: можете га слободно мењати и расподељивати.\n"
+"БЕЗ ГАРАНЦИЈЕ, у границама дозвољеним законом.\n"
+
+#: src/frontend/cmd.cc:930
 #, c-format
 msgid "Coordinate display enabled.\n"
 msgstr "Приказ координата је укључен.\n"
 
-#: src/frontend/cmd.cc:928
+#: src/frontend/cmd.cc:935
 #, c-format
 msgid "Coordinate display disabled.\n"
 msgstr "Приказ координата је искључен.\n"
 
-#: src/frontend/cmd.cc:937
+#: src/frontend/cmd.cc:944
 #, c-format
 msgid "Command 'white' is currently not supported.\n"
 msgstr "Наредба „white“ тренутно није подржана.\n"
 
-#: src/frontend/cmd.cc:969
+#: src/frontend/cmd.cc:976
 #, c-format
 msgid "My rating = %d\n"
 msgstr "Мој пласман = %d\n"
 
-#: src/frontend/cmd.cc:970
+#: src/frontend/cmd.cc:977
 #, c-format
 msgid "Opponent rating = %d\n"
 msgstr "Пласман противника = %d\n"
 
-#: src/frontend/cmd.cc:972
+#: src/frontend/cmd.cc:979
 msgid "time"
 msgstr "време"
 
-#: src/frontend/cmd.cc:974
+#: src/frontend/cmd.cc:981
 msgid "moves"
 msgstr "потези"
 
-#: src/frontend/cmd.cc:979 src/frontend/cmd.cc:986 src/frontend/cmd.cc:995
-#: src/frontend/cmd.cc:1004
+#: src/frontend/cmd.cc:986 src/frontend/cmd.cc:993 src/frontend/cmd.cc:1002
+#: src/frontend/cmd.cc:1011
 #, c-format
 msgid "No. of moves generated = %ld\n"
 msgstr "Бр. направљених потеза = %ld\n"
 
-#: src/frontend/cmd.cc:1008
+#: src/frontend/cmd.cc:1015
 #, c-format
 msgid "Command 'show eval/score' is currently not supported.\n"
 msgstr "Наредба „show eval/score“ тренутно није подржана.\n"
 
-#: src/frontend/cmd.cc:1015
+#: src/frontend/cmd.cc:1022
 #, c-format
 msgid "Command 'show pin' is currently not supported.\n"
 msgstr "Наредба „show pin“ тренутно није подржана.\n"
 
-#: src/frontend/cmd.cc:1027
+#: src/frontend/cmd.cc:1034
 #, c-format
 msgid "Command 'test' is currently not supported.\n"
 msgstr "Наредба „test“ тренутно није подржана.\n"
 
-#: src/frontend/cmd.cc:1045
+#: src/frontend/cmd.cc:1052
 msgid " Quits the program."
 msgstr " Излази из програма."
 
-#: src/frontend/cmd.cc:1047
+#: src/frontend/cmd.cc:1054
 msgid " In analysis mode this stops analysis, otherwise it quits the program."
 msgstr ""
 " У режиму анализирања зауставља анализирање, у супротном излази из програма."
 
-#: src/frontend/cmd.cc:1049
+#: src/frontend/cmd.cc:1056
 msgid " Produces a help blurb corresponding to this list of commands."
 msgstr " Приказује помоћ која одговара овом списку наредби."
 
-#: src/frontend/cmd.cc:1051
-msgid " add - compiles book.bin from a pgn book file"
-msgstr " add — преводи „book.bin“ из датотеке пгн књиге"
+#: src/frontend/cmd.cc:1058
+msgid " add FILENAME - compiles book.bin from pgn book FILENAME"
+msgstr " add ДТТКА – преводи „book.bin“ из НАЗИВ ДАТОТЕКЕ пгн књиге"
 
-#: src/frontend/cmd.cc:1052
+#: src/frontend/cmd.cc:1059
 msgid " on - enables use of book (default)"
 msgstr " on — укључује коришћење књиге (подразумевано)"
 
-#: src/frontend/cmd.cc:1053
+#: src/frontend/cmd.cc:1060
 msgid " off - disables use of book"
 msgstr " off искључује коришћење књиге"
 
-#: src/frontend/cmd.cc:1054
+#: src/frontend/cmd.cc:1061
 msgid " worst - plays worst move from book"
 msgstr " worst — игра најгори потез из књиге"
 
-#: src/frontend/cmd.cc:1055
+#: src/frontend/cmd.cc:1062
 msgid " best - plays best move from book"
 msgstr " best — игра најбољи потез из књиге"
 
-#: src/frontend/cmd.cc:1056
+#: src/frontend/cmd.cc:1063
 msgid " prefer - same as 'book on' (default)"
 msgstr " prefer — исто као „book on“ (подразумевано)"
 
-#: src/frontend/cmd.cc:1057
+#: src/frontend/cmd.cc:1064
 msgid " random - plays any move from book"
 msgstr " random — игра било који потез из књиге"
 
-#: src/frontend/cmd.cc:1059
+#: src/frontend/cmd.cc:1066
 msgid " Prints out the version of this program."
 msgstr " Исписује издање овог програма."
 
-#: src/frontend/cmd.cc:1062
+#: src/frontend/cmd.cc:1069
 msgid " Backs up one move in pgn loaded game."
 msgstr " Прави резерву једног потеза у пгн учитаној игри."
 
-#: src/frontend/cmd.cc:1064
+#: src/frontend/cmd.cc:1071
 msgid " Saves the game so far from memory to the file."
 msgstr " Чува игру из меморије у датотеку."
 
-#: src/frontend/cmd.cc:1066
+#: src/frontend/cmd.cc:1073
 msgid " Loads the game in the file into memory."
 msgstr " Учитава игру из датотеке у меморију."
 
-#: src/frontend/cmd.cc:1068
+#: src/frontend/cmd.cc:1075
 msgid ""
 " Loads the game in the file into memory, and enables\n"
 " the commands 'first', 'last', 'next', 'previous'."
@@ -496,19 +534,19 @@ msgstr ""
 " Учитава игру у датотеци у меморију, и укључује\n"
 " наредбе „first“, „last“, „next“, „previous“."
 
-#: src/frontend/cmd.cc:1072
+#: src/frontend/cmd.cc:1079
 msgid " Advances one move in pgn loaded game."
 msgstr " Напредује један потез у пгн учитаној игри."
 
-#: src/frontend/cmd.cc:1074
+#: src/frontend/cmd.cc:1081
 msgid " Goes to begin position of pgn loaded game."
 msgstr " Иде на почетни положај пгн учитане игре."
 
-#: src/frontend/cmd.cc:1076
+#: src/frontend/cmd.cc:1083
 msgid " Goes to end position of pgn loaded game."
 msgstr " Иде на крајњи положај пгн учитане игре."
 
-#: src/frontend/cmd.cc:1079
+#: src/frontend/cmd.cc:1086
 msgid ""
 " Makes the program stop moving. You may now enter moves\n"
 " to reach some position in the future."
@@ -516,15 +554,15 @@ msgstr ""
 " Чини да програм престане да се креће. Сада можете да унесете\n"
 " потезе да достигнете неки будући положај."
 
-#: src/frontend/cmd.cc:1083
+#: src/frontend/cmd.cc:1090
 msgid " Program plays white."
 msgstr " Програм игра белог."
 
-#: src/frontend/cmd.cc:1085
+#: src/frontend/cmd.cc:1092
 msgid " Program plays black."
 msgstr " Програм игра црног."
 
-#: src/frontend/cmd.cc:1087
+#: src/frontend/cmd.cc:1094
 msgid ""
 " Computer takes whichever side is on move and begins its\n"
 " thinking immediately."
@@ -532,7 +570,7 @@ msgstr ""
 " Рачунар заузима страну онога ко је на потезу и одмах\n"
 " започиње његово размишљање."
 
-#: src/frontend/cmd.cc:1090
+#: src/frontend/cmd.cc:1097
 msgid ""
 " Arranges for verbose thinking output showing variation, score,\n"
 " time, depth, etc."
@@ -540,11 +578,11 @@ msgstr ""
 " Ређа за излаз опширног размишљања приказујући промене, резултат,\n"
 " време, дубину, итд."
 
-#: src/frontend/cmd.cc:1093
+#: src/frontend/cmd.cc:1100
 msgid " Turns off verbose thinking output."
 msgstr " Искључује излаз опширног размишљања."
 
-#: src/frontend/cmd.cc:1095
+#: src/frontend/cmd.cc:1102
 msgid ""
 " Lets you input your name. Also writes the log.nnn and\n"
 " corresponding game.nnn files. For details please see\n"
@@ -554,11 +592,11 @@ msgstr ""
 " и одговарајућу „game.nnn“ датотеку. За појединости\n"
 " погледајте одељке обликовања помоћне датотеке."
 
-#: src/frontend/cmd.cc:1099
+#: src/frontend/cmd.cc:1106
 msgid " Mostly used by Internet Chess Server."
 msgstr " Углавном га користи Интернет шаховски сервер."
 
-#: src/frontend/cmd.cc:1101
+#: src/frontend/cmd.cc:1108
 msgid ""
 " This command reactivates a game that has been terminated automatically\n"
 " due to checkmate or no more time on the clock. However, it does not\n"
@@ -570,15 +608,15 @@ msgstr ""
 " услове. Моћи ћете да поништите потез или два или да додате време на\n"
 " сату помоћу „level“ или „time“."
 
-#: src/frontend/cmd.cc:1106
+#: src/frontend/cmd.cc:1113
 msgid " Inputs the estimated rating for computer and for its opponent."
 msgstr " Уноси процењени пласман за рачунар и за његовог противника."
 
-#: src/frontend/cmd.cc:1108
+#: src/frontend/cmd.cc:1115
 msgid " Sets up a new game (i.e. pieces in original positions)."
 msgstr " Подешава нову игру (тј. фигуре на почетне положаје)."
 
-#: src/frontend/cmd.cc:1110
+#: src/frontend/cmd.cc:1117
 msgid ""
 " Inputs time left in game for computer in hundredths of a second.\n"
 " Mostly used by Internet Chess Server."
@@ -586,35 +624,35 @@ msgstr ""
 " Уноси преостало време у игри за рачунар у стотинкама секунде.\n"
 " Углавном га користи Интернет шаховски сервер."
 
-#: src/frontend/cmd.cc:1113
+#: src/frontend/cmd.cc:1120
 msgid " on - enables using the memory hash table to speed up search"
 msgstr " on — укључује коришћење хеш табеле меморије да убрза претрагу"
 
-#: src/frontend/cmd.cc:1114
+#: src/frontend/cmd.cc:1121
 msgid " off - disables the memory hash table"
 msgstr " off — искључује хеш табелу меморије"
 
-#: src/frontend/cmd.cc:1116
+#: src/frontend/cmd.cc:1123
 msgid " Sets the hash table to permit storage of N MB."
 msgstr " Подешава хеш табелу да дозволи складиштење N MB."
 
-#: src/frontend/cmd.cc:1118
+#: src/frontend/cmd.cc:1125
 msgid " on - enables using the null-move heuristic to speed up search"
 msgstr " on — укључује коришћење откривања ништавног потеза да убрза претрагу"
 
-#: src/frontend/cmd.cc:1119
+#: src/frontend/cmd.cc:1126
 msgid " off - disables using the null-move heuristic"
 msgstr " off — искључује коришћење откривања ништавног потеза"
 
-#: src/frontend/cmd.cc:1121
+#: src/frontend/cmd.cc:1128
 msgid " on - enables use of xboard/winboard"
 msgstr " on — укључује коришћење „xboard/winboard“-а"
 
-#: src/frontend/cmd.cc:1122
+#: src/frontend/cmd.cc:1129
 msgid " off - disables use of xboard/winboard"
 msgstr " off — искључује коришћење „xboard/winboard“-а"
 
-#: src/frontend/cmd.cc:1124
+#: src/frontend/cmd.cc:1131
 msgid ""
 " Sets the program to look N ply (half-moves) deep for every\n"
 " search it performs. If there is a checkmate or other condition\n"
@@ -624,7 +662,7 @@ msgstr ""
 " претрагу коју обавља. Ако је дошло до шах-мата или другог услова\n"
 " који не дозвољава ту дубину, онда га неће бити."
 
-#: src/frontend/cmd.cc:1128
+#: src/frontend/cmd.cc:1135
 msgid ""
 " Sets time control to be MOVES in MINUTES, with each move giving\n"
 " an INCREMENT (in seconds, i.e. a Fischer-style clock)."
@@ -632,119 +670,119 @@ msgstr ""
 " Подешава управљање временом на ПОТЕЗА у МИНУТИМА, са сваким потезом\n"
 " који даје ПОВЕЋАЊЕ (у секундама, тј. сат у Фишеровом стилу)."
 
-#: src/frontend/cmd.cc:1132
+#: src/frontend/cmd.cc:1139
 msgid " Loads a position in EPD format from disk into memory."
 msgstr " Учитава положај у ЕПД запису са диска у меморију."
 
-#: src/frontend/cmd.cc:1135
+#: src/frontend/cmd.cc:1142
 msgid " Saves game position into EPD format from memory to disk."
 msgstr " Чува положај игре у ЕПД запису са меморије на диск."
 
-#: src/frontend/cmd.cc:1137
+#: src/frontend/cmd.cc:1144
 msgid " Switches side to move."
 msgstr " Пребацује стране за потез."
 
-#: src/frontend/cmd.cc:1140
+#: src/frontend/cmd.cc:1147
 msgid " Solves the positions in FILENAME."
 msgstr " Решава положаје у НАЗИВУДАТОТЕКЕ."
 
-#: src/frontend/cmd.cc:1142
+#: src/frontend/cmd.cc:1149
 msgid " Backs up two moves in game history."
 msgstr " Прави резерву два потеза у историјату игре."
 
-#: src/frontend/cmd.cc:1144
+#: src/frontend/cmd.cc:1151
 msgid " Backs up one move in game history."
 msgstr " Прави резерву једног потеза у историјату игре."
 
-#: src/frontend/cmd.cc:1146
+#: src/frontend/cmd.cc:1153
 msgid " Displays command line syntax."
 msgstr " Приказује синтаксу линије наредби."
 
-#: src/frontend/cmd.cc:1148
+#: src/frontend/cmd.cc:1155
 msgid " board - displays the current board"
 msgstr " board — приказује текућу таблу"
 
-#: src/frontend/cmd.cc:1149
+#: src/frontend/cmd.cc:1156
 msgid " time - displays the time settings"
 msgstr " time — приказује подешавања времена"
 
-#: src/frontend/cmd.cc:1150
+#: src/frontend/cmd.cc:1157
 msgid " moves - shows all moves using one call to routine"
 msgstr " moves — показује све потезе користећи један позив по рутини"
 
-#: src/frontend/cmd.cc:1151
+#: src/frontend/cmd.cc:1158
 msgid " escape - shows moves that escape from check using one call to routine"
 msgstr ""
 " escape — приказује потезе који измичу провери користећи један позив по "
 "рутини"
 
-#: src/frontend/cmd.cc:1152
+#: src/frontend/cmd.cc:1159
 msgid " noncapture - shows non-capture moves"
 msgstr " noncapture — приказује потезе који не задају шах"
 
-#: src/frontend/cmd.cc:1153
+#: src/frontend/cmd.cc:1160
 msgid " capture - shows capture moves"
 msgstr " capture — приказује потезе који задају шах"
 
-#: src/frontend/cmd.cc:1154
+#: src/frontend/cmd.cc:1161
 msgid " eval [or score] - shows the evaluation per piece and overall"
 msgstr " eval [или score] — приказује процену по фигури и укупност"
 
-#: src/frontend/cmd.cc:1155
+#: src/frontend/cmd.cc:1162
 msgid " game - shows moves in game history"
 msgstr " game — показује потезе у историјату игре"
 
-#: src/frontend/cmd.cc:1156
+#: src/frontend/cmd.cc:1163
 msgid " pin - shows pinned pieces"
 msgstr " pin — показује прикачене фигуре"
 
-#: src/frontend/cmd.cc:1158
+#: src/frontend/cmd.cc:1165
 msgid " movelist - reads in an epd file and shows legal moves for its entries"
 msgstr ""
 " movelist — чита у епд датотеци и показује исправне потезе за њене уносе"
 
-#: src/frontend/cmd.cc:1159
+#: src/frontend/cmd.cc:1166
 msgid ""
 " capture - reads in an epd file and shows legal captures for its entries"
 msgstr ""
 " capture — чита у епд датотеци и показује исправне потезе који задају шах за "
 "њене уносе"
 
-#: src/frontend/cmd.cc:1160
+#: src/frontend/cmd.cc:1167
 msgid " movegenspeed - tests speed of move generator"
 msgstr " movegenspeed — испробава брзину творца потеза"
 
-#: src/frontend/cmd.cc:1161
+#: src/frontend/cmd.cc:1168
 msgid " capturespeed - tests speed of capture move generator"
 msgstr " capturespeed — испробава брзину творца потеза који задају шах"
 
-#: src/frontend/cmd.cc:1162
+#: src/frontend/cmd.cc:1169
 msgid " eval - reads in an epd file and shows evaluation for its entries"
 msgstr " eval — чита у епд датотеци и показује процене за њене уносе"
 
-#: src/frontend/cmd.cc:1163
+#: src/frontend/cmd.cc:1170
 msgid " evalspeed - tests speed of the evaluator"
 msgstr " evalspeed — испробава брзину процењивача"
 
-#: src/frontend/cmd.cc:1165
+#: src/frontend/cmd.cc:1172
 msgid " Shows moves from opening book."
 msgstr " Показује потезе из отворене књиге."
 
-#: src/frontend/cmd.cc:1167
+#: src/frontend/cmd.cc:1174
 msgid " Enables display board in graphic mode."
 msgstr " Укључује приказ табле у графичком режиму."
 
-#: src/frontend/cmd.cc:1169
+#: src/frontend/cmd.cc:1176
 msgid " Disables graphic mode and display classical view."
 msgstr " Искључује графички режим и приказује класичан преглед."
 
-#: src/frontend/cmd.cc:1171
+#: src/frontend/cmd.cc:1178
 msgid ""
 " Displays the chessboard rank and file in both graphic and classical views."
 msgstr ""
 " Приказује ранг шаховске табле и датотеку у графичком и у класичном прегледу."
 
-#: src/frontend/cmd.cc:1173
+#: src/frontend/cmd.cc:1180
 msgid ""
 " Does not display the chessboard rank nor file in either mode (graphic nor "
 "classical)."
@@ -752,7 +790,7 @@ msgstr ""
 " Не приказује ни ранг шаховске табле ни датотеку ни у једном режиму (ни у "
 "графичком ни у класичном)."
 
-#: src/frontend/cmd.cc:1199
+#: src/frontend/cmd.cc:1206
 #, c-format
 msgid ""
 "Help for command '%s' not found.\n"
@@ -761,12 +799,12 @@ msgstr ""
 "Нисам пронашао помоћ за наредбу „%s“.\n"
 "\n"
 
-#: src/frontend/cmd.cc:1201
+#: src/frontend/cmd.cc:1208
 #, c-format
 msgid "List of commands: (help COMMAND to get more help)\n"
 msgstr "Списак наредби: („help НАРЕДБА“ за више помоћи)\n"
 
-#: src/frontend/engine.cc:316
+#: src/frontend/engine.cc:325
 #, c-format
 msgid ""
 "\n"
@@ -801,42 +839,3 @@ msgstr "Црни"
 #: src/frontend/input.cc:151
 msgid "White"
 msgstr "Бели"
-
-#~ msgid "Error reading contents of file '%s'.\n"
-#~ msgstr "Грешка читања садржаја датотеке „%s“.\n"
-
-#~ msgid "Incorrect epd file.\n"
-#~ msgstr "Неисправна епд датотека.\n"
-
-#~ msgid "y"
-#~ msgstr "д"
-
-#~ msgid "n"
-#~ msgstr "н"
-
-#~ msgid "File with name %s already exists.\n"
-#~ msgstr "Датотека под називом „%s“ већ постоји.\n"
-
-#~ msgid "Overwrite file? [y/n]: "
-#~ msgstr "Да препишем датотеку? [y/n]: "
-
-#~ msgid "Invalid answer! "
-#~ msgstr "Неисправан одговор! "
-
-#~ msgid "File not saved.\n"
-#~ msgstr "Датотека није сачувана.\n"
-
-#~ msgid "File %s is overwritten.\n"
-#~ msgstr "Датотека „%s“ је преписана.\n"
-
-#~ msgid "Invalid answer!"
-#~ msgstr "Неисправан одговор!"
-
-#~ msgid "Old TimeLimit = %g\n"
-#~ msgstr "Старо време = %g\n"
-
-#~ msgid "New TimeLimit = %g\n"
-#~ msgstr "Ново време = %g\n"
-
-#~ msgid " an INCREMENT (in seconds, i.e. Fischer-style clock)."
-#~ msgstr " ПОВЕЋАЊЕ (у секундама, тј. сат у Фишеровом стилу)."
