@@ -14,7 +14,9 @@ build_gnuchess() {
 
     # malloc(0)/realloc(0) =yes come from sst-config.cache (Solaris 7's
     # libc returns non-NULL for zero-byte requests, matching glibc).
-    std_cross_build gnuchess "${WORK}/gnuchess-${VERSION}" "$staging_destination"
+    # Solaris 7 keeps the real thread implementation in libpthread.
+    std_cross_build gnuchess "${WORK}/gnuchess-${VERSION}" "$staging_destination" \
+        PTHREAD_LIBS="-lpthread" LIBS="${COMMON_LIBS} -lpthread"
 
     pkg_staging "${PKG_CODE}" "${VERSION}" "${staging_destination}" "${PACKAGES_DIR}/gnuchess"
 }
