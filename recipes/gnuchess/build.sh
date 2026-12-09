@@ -1,7 +1,7 @@
 PKG_CODE="SSTgchss"
 VERSION="6.3.0"
 URL="https://ftpmirror.gnu.org/gnu/chess/gnuchess-6.3.0.tar.gz"
-SHA256=""
+SHA256="0b37bec2098c2ad695b7443e5d7944dc6dc8284f8d01fcc30bdb94dd033ca23a"
 
 build_gnuchess() {
     banner "Building: gnuchess ${VERSION}"
