@@ -1,7 +1,7 @@
 PKG="SSTgchss"
 NAME="gnuchess - GNU Chess engine"
 ARCH="sparc"
-VERSION="6.2.9,REV=1"
+VERSION="6.3.0,REV=2"
 CATEGORY="application"
 VENDOR="Sunstorm Project"
 BASEDIR="/opt/sst"

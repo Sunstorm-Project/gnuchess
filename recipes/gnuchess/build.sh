@@ -11,6 +11,7 @@ build_gnuchess() {
     download "${URL}" "${SOURCES}/gnuchess-${VERSION}.tar.gz"
     verify_sha256 "${SOURCES}/gnuchess-${VERSION}.tar.gz" "${SHA256}"
     cd "$WORK" && tar xf "${SOURCES}/gnuchess-${VERSION}.tar.gz"
+    patch -d "${WORK}/gnuchess-${VERSION}" -p1 < "${PACKAGES_DIR}/gnuchess/optional-config.patch" || return 1
 
     # malloc(0)/realloc(0) =yes come from sst-config.cache (Solaris 7's
     # libc returns non-NULL for zero-byte requests, matching glibc).

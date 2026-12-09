@@ -1,0 +1,23 @@
+--- a/src/adapter/main.cpp
++++ b/src/adapter/main.cpp
+@@ -167,8 +167,9 @@
+ 
+    file_name = option_get_string("OptionFile");
+ 
+-   file = fopen(file_name,"r");
+-   if (file == NULL) my_fatal( "Can't open file \"%s\": %s - using defaults\n",file_name,strerror(errno));
++   // Missing optional configuration still needs normal engine initialization.
++   file = file_name != NULL ? fopen(file_name,"r") : NULL;
++   if (file_name != NULL && file == NULL) my_fatal( "Can't open file \"%s\": %s - using defaults\n",file_name,strerror(errno));
+ 
+    // PolyGlot options (assumed first)
+ 
+@@ -190,7 +191,7 @@
+    }
+ 
+    my_log("POLYGLOT *** START ***\n");
+-   my_log("POLYGLOT INI file \"%s\"\n",file_name);
++   my_log("POLYGLOT INI file \"%s\"\n",file_name != NULL ? file_name : "(defaults)");
+ 
+    // engine options (assumed second and last)
+ 
